@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "littlebigredstone:items/rs_nor_latch",
+    "layer1": "littlebigredstone:logic/border_square"
+  }
+}

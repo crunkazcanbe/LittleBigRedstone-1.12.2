@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "slimeball"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "nuggetIron"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dyeBrown"
+    }
+  ],
+  "result": {
+    "item": "littlebigredstone:sticky_note",
+    "data": 12
+  }
+}

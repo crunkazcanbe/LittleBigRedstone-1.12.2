@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "color=white": {
+      "model": "littlebigredstone:microchip_white"
+    },
+    "color=orange": {
+      "model": "littlebigredstone:microchip_orange"
+    },
+    "color=magenta": {
+      "model": "littlebigredstone:microchip_magenta"
+    },
+    "color=light_blue": {
+      "model": "littlebigredstone:microchip_light_blue"
+    },
+    "color=yellow": {
+      "model": "littlebigredstone:microchip_yellow"
+    },
+    "color=lime": {
+      "model": "littlebigredstone:microchip_lime"
+    },
+    "color=pink": {
+      "model": "littlebigredstone:microchip_pink"
+    },
+    "color=gray": {
+      "model": "littlebigredstone:microchip_gray"
+    },
+    "color=silver": {
+      "model": "littlebigredstone:microchip_silver"
+    },
+    "color=cyan": {
+      "model": "littlebigredstone:microchip_cyan"
+    },
+    "color=purple": {
+      "model": "littlebigredstone:microchip_purple"
+    },
+    "color=blue": {
+      "model": "littlebigredstone:microchip_blue"
+    },
+    "color=brown": {
+      "model": "littlebigredstone:microchip_brown"
+    },
+    "color=green": {
+      "model": "littlebigredstone:microchip_green"
+    },
+    "color=red": {
+      "model": "littlebigredstone:microchip_red"
+    },
+    "color=black": {
+      "model": "littlebigredstone:microchip_black"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "R  ",
+    "QrR",
+    "R  "
+  ],
+  "key": {
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "Q": {
+      "type": "forge:ore_dict",
+      "ore": "gemQuartz"
+    },
+    "r": {
+      "item": "littlebigredstone:redstone_bit"
+    }
+  },
+  "result": {
+    "item": "littlebigredstone:reader"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "1  ",
+    "Rr2",
+    "2  "
+  ],
+  "key": {
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "r": {
+      "item": "littlebigredstone:redstone_bit"
+    },
+    "1": {
+      "item": "littlebigredstone:and_gate"
+    },
+    "2": {
+      "item": "littlebigredstone:nor_gate"
+    }
+  },
+  "result": {
+    "item": "littlebigredstone:xor_gate",
+    "count": 1
+  }
+}

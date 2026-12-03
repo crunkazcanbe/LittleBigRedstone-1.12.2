@@ -1,0 +1,22 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "RrR",
+    " p "
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:sticky_piston"
+    },
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "r": {
+      "item": "littlebigredstone:redstone_bit"
+    }
+  },
+  "result": {
+    "item": "littlebigredstone:pulse_throttler"
+  }
+}

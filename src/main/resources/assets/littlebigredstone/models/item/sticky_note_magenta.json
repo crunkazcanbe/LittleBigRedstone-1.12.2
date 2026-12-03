@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "littlebigredstone:items/sticky_note_magenta"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "littlebigredstone:has_text": 1
+      },
+      "model": "littlebigredstone:item/sticky_note_magenta_text"
+    }
+  ]
+}

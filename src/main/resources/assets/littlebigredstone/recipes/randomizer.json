@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "GGR",
+    "1rR",
+    "GGR"
+  ],
+  "key": {
+    "G": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGold"
+    },
+    "1": {
+      "item": "minecraft:dropper"
+    },
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "r": {
+      "item": "littlebigredstone:redstone_bit"
+    }
+  },
+  "result": {
+    "item": "littlebigredstone:randomizer"
+  }
+}

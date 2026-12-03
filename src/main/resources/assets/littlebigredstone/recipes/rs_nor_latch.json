@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "R1 ",
+    " rR",
+    "R1 "
+  ],
+  "key": {
+    "1": {
+      "item": "littlebigredstone:nor_gate"
+    },
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "r": {
+      "item": "littlebigredstone:redstone_bit"
+    }
+  },
+  "result": {
+    "item": "littlebigredstone:rs_nor_latch"
+  }
+}

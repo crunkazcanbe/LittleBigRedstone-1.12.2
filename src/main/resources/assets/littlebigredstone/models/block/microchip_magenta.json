@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "littlebigredstone:blocks/microchip/side_magenta",
+    "up": "littlebigredstone:blocks/microchip/top_magenta",
+    "down": "littlebigredstone:blocks/microchip/bottom",
+    "north": "littlebigredstone:blocks/microchip/side_magenta",
+    "south": "littlebigredstone:blocks/microchip/side_magenta",
+    "east": "littlebigredstone:blocks/microchip/side_magenta",
+    "west": "littlebigredstone:blocks/microchip/side_magenta"
+  }
+}

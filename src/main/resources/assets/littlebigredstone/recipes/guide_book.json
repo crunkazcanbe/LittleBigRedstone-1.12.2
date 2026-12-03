@@ -1,0 +1,10 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "littlebigredstone:redstone_bit" }
+  ],
+  "result": {
+    "item": "littlebigredstone:guide_book"
+  }
+}
