@@ -137,7 +137,14 @@ public class GuiMicrochip extends GuiScreen {
         String zoomText = Math.round(zoom / ZOOM_MIN * 100) + "%";
         fontRenderer.drawString(zoomText, left + w - 22 - fontRenderer.getStringWidth(zoomText), top + 6, C_DIM);
         String hint = "right-click a piece = settings | drag it off the board = take back | output dot -> input dot = wire | scroll = zoom, drag empty = pan";
-        fontRenderer.drawString(fontRenderer.trimStringToWidth(hint, w - 66 - 30 - fontRenderer.getStringWidth(zoomText)), left + 66, top + 6, C_DIM);
+        int room = w - 66 - 30 - fontRenderer.getStringWidth(zoomText);
+        String shown = "";                                            // whole tips only, never cut mid-word
+        for (String part : hint.split(" \\| ")) {
+            String next = shown.isEmpty() ? part : shown + " | " + part;
+            if (fontRenderer.getStringWidth(next) > room) break;
+            shown = next;
+        }
+        fontRenderer.drawString(shown, left + 66, top + 6, C_DIM);
 
         drawPalette(mx, my);
         drawThermometer(chip, tile);

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1 - 2026-12-09
+
+**Little Big Redstone (1.12.2 port) 1.1.1 (PREVIEW)**
+
+- mcmod.info is keyed by the mod id, so Forge shows the mod's name, credits and version.
+- The microchip editor hint line shows only whole tips (it was cut mid-word on narrow windows).
+
+PREVIEW — expect bugs, please report them in Issues. Made with AI (Claude Opus 5.5), directed by Josie.
+
 ## 1.1.0 - 2026-12-03
 
 **Little Big Redstone 1.1.0 for 1.12.2 — PREVIEW.** Replaces 1.0.0 (old chips and disks load fine).
